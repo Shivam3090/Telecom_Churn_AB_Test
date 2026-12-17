@@ -1,0 +1,4 @@
+segment,customers,rate_control,rate_treatment,diff,ci_low,ci_high,p_value,p_holm,customer_value,offer_cost,net_per_customer,net_low,net_high
+"Month-to-month, under 1 year",10332,0.2752,0.1721,-0.1031,-0.1191,-0.0872,0.0,0.0,468.1772,27.4753,20.7974,13.3277,28.2671
+"Month-to-month, 1 year or more",10443,0.1415,0.125,-0.0165,-0.0296,-0.0035,0.013,0.026,467.7143,28.1516,-20.424,-26.519,-14.3291
+On contract,19065,0.0542,0.0514,-0.0028,-0.0092,0.0035,0.3835,0.3835,552.5074,29.2316,-27.6724,-31.1793,-24.1654
